@@ -1,0 +1,394 @@
+[
+  {
+    "id": "bench-press",
+    "name": "Barbell bench press",
+    "description": "A horizontal pressing movement that builds strength across the chest, shoulders, and triceps.",
+    "primaryMuscle": "Chest",
+    "secondaryMuscles": [
+      "Front delts",
+      "Triceps"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Set your eyes beneath the bar and plant both feet firmly on the floor.",
+      "Grip the bar just outside shoulder width and lower it with control toward your mid-chest.",
+      "Press the bar upward while keeping your wrists stacked over your elbows."
+    ],
+    "category": "Strength"
+  },
+  {
+    "id": "incline-press",
+    "name": "Incline dumbbell press",
+    "description": "An upper-chest pressing variation performed on an inclined bench with independent dumbbells.",
+    "primaryMuscle": "Chest",
+    "secondaryMuscles": [
+      "Front delts",
+      "Triceps"
+    ],
+    "equipment": "Dumbbells",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Set the bench to a moderate incline and position the dumbbells at shoulder height.",
+      "Press the dumbbells upward without letting them drift toward your head.",
+      "Lower them until your elbows are just below the bench, then repeat smoothly."
+    ],
+    "category": "Hypertrophy"
+  },
+  {
+    "id": "cable-fly",
+    "name": "Cable chest fly",
+    "description": "A controlled cable isolation exercise for maintaining chest tension through the full range of motion.",
+    "primaryMuscle": "Chest",
+    "secondaryMuscles": [
+      "Front delts"
+    ],
+    "equipment": "Cable",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Set both handles around chest height and stand in a stable staggered stance.",
+      "Bring the handles together in front of your chest with a soft bend in your elbows.",
+      "Return slowly until your chest is stretched without losing shoulder control."
+    ],
+    "category": "Hypertrophy"
+  },
+  {
+    "id": "lat-pulldown",
+    "name": "Lat pulldown",
+    "description": "A vertical pulling movement that trains the lats while reinforcing controlled shoulder movement.",
+    "primaryMuscle": "Back",
+    "secondaryMuscles": [
+      "Biceps",
+      "Rear delts"
+    ],
+    "equipment": "Cable",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Secure your thighs under the pads and grip the bar slightly wider than shoulder width.",
+      "Pull the bar toward your upper chest by driving your elbows down.",
+      "Return the bar under control without swinging or shrugging."
+    ],
+    "category": "Strength"
+  },
+  {
+    "id": "seated-row",
+    "name": "Seated cable row",
+    "description": "A horizontal pulling exercise that develops the mid-back through a stable seated position.",
+    "primaryMuscle": "Back",
+    "secondaryMuscles": [
+      "Biceps",
+      "Rear delts"
+    ],
+    "equipment": "Cable",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Sit tall with a neutral spine and hold the handle with both hands.",
+      "Pull the handle toward your lower ribs while keeping your shoulders down.",
+      "Extend your arms slowly and let your shoulder blades move naturally."
+    ],
+    "category": "Hypertrophy"
+  },
+  {
+    "id": "lateral-raise",
+    "name": "Dumbbell lateral raise",
+    "description": "A shoulder isolation movement that targets the side delts with light, controlled resistance.",
+    "primaryMuscle": "Shoulders",
+    "secondaryMuscles": [
+      "Upper traps"
+    ],
+    "equipment": "Dumbbells",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Stand tall with a dumbbell in each hand and a slight bend in your elbows.",
+      "Raise your arms out to the sides until they reach shoulder height.",
+      "Lower the dumbbells slowly and keep your torso still throughout the set."
+    ],
+    "category": "Hypertrophy"
+  },
+  {
+    "id": "back-squat",
+    "name": "Back squat",
+    "description": "A compound lower-body lift that develops leg strength through a braced, full-body movement.",
+    "primaryMuscle": "Quads",
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "Advanced",
+    "instructions": [
+      "Rest the bar securely across your upper back and brace before unracking.",
+      "Sit down and back while keeping your knees tracking with your toes.",
+      "Drive through the floor to stand tall without losing your brace."
+    ],
+    "category": "Strength"
+  },
+  {
+    "id": "romanian-deadlift",
+    "name": "Romanian deadlift",
+    "description": "A hip-hinge exercise that loads the hamstrings and glutes while reinforcing posterior-chain control.",
+    "primaryMuscle": "Hamstrings",
+    "secondaryMuscles": [
+      "Glutes",
+      "Lower back"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Hold the bar close to your thighs with a soft bend in your knees.",
+      "Push your hips back while keeping your spine neutral and the bar close.",
+      "Drive your hips forward to stand without leaning back at the top."
+    ],
+    "category": "Strength"
+  },
+  {
+    "id": "leg-press",
+    "name": "Leg press",
+    "description": "A supported lower-body press that lets you train the legs with a stable torso position.",
+    "primaryMuscle": "Quads",
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": "Machine",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Set the seat so your lower back stays supported at the bottom position.",
+      "Place your feet evenly on the platform and lower it with control.",
+      "Press through the full foot while keeping your knees aligned with your toes."
+    ],
+    "category": "Hypertrophy"
+  },
+  {
+    "id": "calf-raise",
+    "name": "Standing calf raise",
+    "description": "A simple lower-leg exercise for building strength through the calf muscles.",
+    "primaryMuscle": "Calves",
+    "secondaryMuscles": [
+      "Soleus"
+    ],
+    "equipment": "Machine",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Place the balls of your feet on the platform and brace your shoulders under the pads.",
+      "Lower your heels into a comfortable stretch.",
+      "Push through your toes to rise as high as possible, then pause briefly."
+    ],
+    "category": "Hypertrophy"
+  },
+  {
+    "id": "push-up",
+    "name": "Push-up",
+    "description": "A bodyweight horizontal press that builds chest, shoulder, and triceps strength.",
+    "primaryMuscle": "Chest",
+    "secondaryMuscles": [
+      "Front delts",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": "Bodyweight",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Start in a straight-arm plank with your hands just wider than shoulder width.",
+      "Lower your chest toward the floor while keeping your elbows at a comfortable angle.",
+      "Press the floor away and keep your hips aligned with your shoulders."
+    ],
+    "category": "Strength"
+  },
+  {
+    "id": "shoulder-press",
+    "name": "Dumbbell shoulder press",
+    "description": "A vertical pressing movement that trains the shoulders with independent dumbbells.",
+    "primaryMuscle": "Shoulders",
+    "secondaryMuscles": [
+      "Triceps",
+      "Upper chest"
+    ],
+    "equipment": "Dumbbells",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Sit or stand tall and hold the dumbbells beside your shoulders.",
+      "Brace your trunk and press the weights overhead without arching your lower back.",
+      "Lower the dumbbells under control to shoulder height."
+    ],
+    "category": "Strength"
+  },
+  {
+    "id": "face-pull",
+    "name": "Cable face pull",
+    "description": "A cable pulling exercise for the rear shoulders and upper back.",
+    "primaryMuscle": "Shoulders",
+    "secondaryMuscles": [
+      "Rear delts",
+      "Upper back"
+    ],
+    "equipment": "Cable",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Set a rope attachment around upper-chest height and take a stable stance.",
+      "Pull the rope toward your face, separating your hands as they approach.",
+      "Return slowly while keeping your shoulders relaxed."
+    ],
+    "category": "Hypertrophy"
+  },
+  {
+    "id": "biceps-curl",
+    "name": "Dumbbell biceps curl",
+    "description": "An elbow-flexion exercise that targets the biceps using a pair of dumbbells.",
+    "primaryMuscle": "Biceps",
+    "secondaryMuscles": [
+      "Forearms"
+    ],
+    "equipment": "Dumbbells",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Stand tall with a dumbbell at each side and your elbows close to your torso.",
+      "Curl the weights toward your shoulders without swinging your upper arms.",
+      "Lower the dumbbells slowly to the starting position."
+    ],
+    "category": "Hypertrophy"
+  },
+  {
+    "id": "triceps-pushdown",
+    "name": "Rope triceps pushdown",
+    "description": "A cable isolation exercise that trains the triceps through elbow extension.",
+    "primaryMuscle": "Triceps",
+    "secondaryMuscles": [
+      "Forearms"
+    ],
+    "equipment": "Cable",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Attach a rope to a high pulley and stand with your elbows tucked by your sides.",
+      "Press the rope down until your arms are extended, separating the ends slightly.",
+      "Return under control without letting your elbows drift forward."
+    ],
+    "category": "Hypertrophy"
+  },
+  {
+    "id": "hip-thrust",
+    "name": "Barbell hip thrust",
+    "description": "A hip-extension movement that emphasizes the glutes from a supported position.",
+    "primaryMuscle": "Glutes",
+    "secondaryMuscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Rest your upper back against a bench and position the bar over your hips.",
+      "Brace and drive through your feet to raise your hips until your torso is level.",
+      "Lower the bar with control while keeping your ribs stacked over your pelvis."
+    ],
+    "category": "Strength"
+  },
+  {
+    "id": "walking-lunge",
+    "name": "Walking lunge",
+    "description": "A traveling single-leg exercise for the quads and glutes.",
+    "primaryMuscle": "Quads",
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": "Bodyweight",
+    "difficulty": "Intermediate",
+    "instructions": [
+      "Stand tall with your feet hip-width apart and brace your trunk.",
+      "Step forward and lower until both knees are comfortably bent.",
+      "Push through the front foot to step through and repeat on the other side."
+    ],
+    "category": "Strength"
+  },
+  {
+    "id": "seated-leg-curl",
+    "name": "Seated leg curl",
+    "description": "A machine-based knee-flexion exercise for the hamstrings.",
+    "primaryMuscle": "Hamstrings",
+    "secondaryMuscles": [
+      "Calves"
+    ],
+    "equipment": "Machine",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Adjust the machine so the knee joint lines up with its pivot.",
+      "Curl the pad down and back while keeping your hips against the seat.",
+      "Return slowly until your legs are nearly straight."
+    ],
+    "category": "Hypertrophy"
+  },
+  {
+    "id": "plank",
+    "name": "Forearm plank",
+    "description": "An isometric trunk exercise that trains bracing and body alignment.",
+    "primaryMuscle": "Core",
+    "secondaryMuscles": [
+      "Shoulders",
+      "Glutes"
+    ],
+    "equipment": "Mat",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Place your forearms on the floor with your elbows beneath your shoulders.",
+      "Step back and keep your head, hips, and heels in one line.",
+      "Brace gently and breathe steadily for the planned duration."
+    ],
+    "category": "Conditioning"
+  },
+  {
+    "id": "assisted-pull-up",
+    "name": "Assisted pull-up",
+    "description": "A vertical pull that helps build back and arm strength with adjustable assistance.",
+    "primaryMuscle": "Back",
+    "secondaryMuscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": "Machine",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Choose assistance that lets you control the full movement.",
+      "Grip the handles and pull your elbows down as your chest rises.",
+      "Lower slowly until your arms are extended without swinging."
+    ],
+    "category": "Strength"
+  },
+  {
+    "id": "dumbbell-chest-press",
+    "name": "Dumbbell chest press",
+    "description": "A horizontal press that trains the chest with a comfortable independent range of motion.",
+    "primaryMuscle": "Chest",
+    "secondaryMuscles": [
+      "Front delts",
+      "Triceps"
+    ],
+    "equipment": "Dumbbells",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Lie on a flat bench and hold the dumbbells above your chest.",
+      "Lower them with control until your elbows are just below the bench.",
+      "Press back up while keeping your wrists stacked over your elbows."
+    ],
+    "category": "Strength"
+  },
+  {
+    "id": "back-extension",
+    "name": "Back extension",
+    "description": "A controlled hip-extension exercise for the posterior chain.",
+    "primaryMuscle": "Lower back",
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": "Machine",
+    "difficulty": "Beginner",
+    "instructions": [
+      "Adjust the pad so your hips can hinge freely while your feet are secure.",
+      "Lower your torso with a neutral spine and a controlled hip hinge.",
+      "Raise your torso until your body is aligned without overextending."
+    ],
+    "category": "Strength"
+  }
+]

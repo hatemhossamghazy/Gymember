@@ -1,0 +1,409 @@
+[
+  {
+    "id": "upper-lower-demo",
+    "name": "Upper / Lower",
+    "description": "A balanced four-day split built around steady strength progress.",
+    "weekNumber": 2,
+    "completedSessions": 4,
+    "plannedSessions": 5,
+    "days": [
+      {
+        "id": "upper-a",
+        "name": "Upper body A",
+        "dayType": "workout",
+        "durationMinutes": 50,
+        "exercises": [
+          {
+            "id": "bench-press",
+            "name": "Barbell bench press",
+            "description": "A horizontal pressing movement that builds strength across the chest, shoulders, and triceps.",
+            "primaryMuscle": "Chest",
+            "secondaryMuscles": [
+              "Front delts",
+              "Triceps"
+            ],
+            "equipment": "Barbell",
+            "difficulty": "Intermediate",
+            "instructions": [
+              "Set your eyes beneath the bar and plant both feet firmly on the floor.",
+              "Grip the bar just outside shoulder width and lower it with control toward your mid-chest.",
+              "Press the bar upward while keeping your wrists stacked over your elbows."
+            ],
+            "category": "Strength",
+            "targetSets": 4,
+            "repRange": "6–8 reps",
+            "restSeconds": 120,
+            "notes": "Leave 1–2 reps in reserve."
+          },
+          {
+            "id": "lat-pulldown",
+            "name": "Lat pulldown",
+            "description": "A vertical pulling movement that trains the lats while reinforcing controlled shoulder movement.",
+            "primaryMuscle": "Back",
+            "secondaryMuscles": [
+              "Biceps",
+              "Rear delts"
+            ],
+            "equipment": "Cable",
+            "difficulty": "Beginner",
+            "instructions": [
+              "Secure your thighs under the pads and grip the bar slightly wider than shoulder width.",
+              "Pull the bar toward your upper chest by driving your elbows down.",
+              "Return the bar under control without swinging or shrugging."
+            ],
+            "category": "Strength",
+            "targetSets": 4,
+            "repRange": "8–10 reps",
+            "restSeconds": 90
+          },
+          {
+            "id": "incline-press",
+            "name": "Incline dumbbell press",
+            "description": "An upper-chest pressing variation performed on an inclined bench with independent dumbbells.",
+            "primaryMuscle": "Chest",
+            "secondaryMuscles": [
+              "Front delts",
+              "Triceps"
+            ],
+            "equipment": "Dumbbells",
+            "difficulty": "Intermediate",
+            "instructions": [
+              "Set the bench to a moderate incline and position the dumbbells at shoulder height.",
+              "Press the dumbbells upward without letting them drift toward your head.",
+              "Lower them until your elbows are just below the bench, then repeat smoothly."
+            ],
+            "category": "Hypertrophy",
+            "targetSets": 3,
+            "repRange": "8–10 reps",
+            "restSeconds": 90
+          },
+          {
+            "id": "seated-row",
+            "name": "Seated cable row",
+            "description": "A horizontal pulling exercise that develops the mid-back through a stable seated position.",
+            "primaryMuscle": "Back",
+            "secondaryMuscles": [
+              "Biceps",
+              "Rear delts"
+            ],
+            "equipment": "Cable",
+            "difficulty": "Beginner",
+            "instructions": [
+              "Sit tall with a neutral spine and hold the handle with both hands.",
+              "Pull the handle toward your lower ribs while keeping your shoulders down.",
+              "Extend your arms slowly and let your shoulder blades move naturally."
+            ],
+            "category": "Hypertrophy",
+            "targetSets": 3,
+            "repRange": "10–12 reps",
+            "restSeconds": 75
+          },
+          {
+            "id": "lateral-raise",
+            "name": "Dumbbell lateral raise",
+            "description": "A shoulder isolation movement that targets the side delts with light, controlled resistance.",
+            "primaryMuscle": "Shoulders",
+            "secondaryMuscles": [
+              "Upper traps"
+            ],
+            "equipment": "Dumbbells",
+            "difficulty": "Beginner",
+            "instructions": [
+              "Stand tall with a dumbbell in each hand and a slight bend in your elbows.",
+              "Raise your arms out to the sides until they reach shoulder height.",
+              "Lower the dumbbells slowly and keep your torso still throughout the set."
+            ],
+            "category": "Hypertrophy",
+            "targetSets": 3,
+            "repRange": "12–15 reps",
+            "restSeconds": 60
+          }
+        ]
+      },
+      {
+        "id": "lower-a",
+        "name": "Lower body A",
+        "dayType": "workout",
+        "durationMinutes": 55,
+        "exercises": [
+          {
+            "id": "back-squat",
+            "name": "Back squat",
+            "description": "A compound lower-body lift that develops leg strength through a braced, full-body movement.",
+            "primaryMuscle": "Quads",
+            "secondaryMuscles": [
+              "Glutes",
+              "Hamstrings",
+              "Core"
+            ],
+            "equipment": "Barbell",
+            "difficulty": "Advanced",
+            "instructions": [
+              "Rest the bar securely across your upper back and brace before unracking.",
+              "Sit down and back while keeping your knees tracking with your toes.",
+              "Drive through the floor to stand tall without losing your brace."
+            ],
+            "category": "Strength",
+            "targetSets": 4,
+            "repRange": "5–8 reps",
+            "restSeconds": 150,
+            "notes": "Use a controlled three-second descent."
+          },
+          {
+            "id": "romanian-deadlift",
+            "name": "Romanian deadlift",
+            "description": "A hip-hinge exercise that loads the hamstrings and glutes while reinforcing posterior-chain control.",
+            "primaryMuscle": "Hamstrings",
+            "secondaryMuscles": [
+              "Glutes",
+              "Lower back"
+            ],
+            "equipment": "Barbell",
+            "difficulty": "Intermediate",
+            "instructions": [
+              "Hold the bar close to your thighs with a soft bend in your knees.",
+              "Push your hips back while keeping your spine neutral and the bar close.",
+              "Drive your hips forward to stand without leaning back at the top."
+            ],
+            "category": "Strength",
+            "targetSets": 3,
+            "repRange": "8–10 reps",
+            "restSeconds": 120
+          },
+          {
+            "id": "leg-press",
+            "name": "Leg press",
+            "description": "A supported lower-body press that lets you train the legs with a stable torso position.",
+            "primaryMuscle": "Quads",
+            "secondaryMuscles": [
+              "Glutes",
+              "Hamstrings"
+            ],
+            "equipment": "Machine",
+            "difficulty": "Beginner",
+            "instructions": [
+              "Set the seat so your lower back stays supported at the bottom position.",
+              "Place your feet evenly on the platform and lower it with control.",
+              "Press through the full foot while keeping your knees aligned with your toes."
+            ],
+            "category": "Hypertrophy",
+            "targetSets": 3,
+            "repRange": "10–12 reps",
+            "restSeconds": 90
+          },
+          {
+            "id": "calf-raise",
+            "name": "Standing calf raise",
+            "description": "A simple lower-leg exercise for building strength through the calf muscles.",
+            "primaryMuscle": "Calves",
+            "secondaryMuscles": [
+              "Soleus"
+            ],
+            "equipment": "Machine",
+            "difficulty": "Beginner",
+            "instructions": [
+              "Place the balls of your feet on the platform and brace your shoulders under the pads.",
+              "Lower your heels into a comfortable stretch.",
+              "Push through your toes to rise as high as possible, then pause briefly."
+            ],
+            "category": "Hypertrophy",
+            "targetSets": 4,
+            "repRange": "12–15 reps",
+            "restSeconds": 60
+          }
+        ]
+      },
+      {
+        "id": "rest-a",
+        "name": "Rest & recover",
+        "dayType": "rest",
+        "durationMinutes": 0,
+        "exercises": []
+      },
+      {
+        "id": "upper-b",
+        "name": "Upper body B",
+        "dayType": "workout",
+        "durationMinutes": 48,
+        "exercises": [
+          {
+            "id": "incline-press",
+            "name": "Incline dumbbell press",
+            "description": "An upper-chest pressing variation performed on an inclined bench with independent dumbbells.",
+            "primaryMuscle": "Chest",
+            "secondaryMuscles": [
+              "Front delts",
+              "Triceps"
+            ],
+            "equipment": "Dumbbells",
+            "difficulty": "Intermediate",
+            "instructions": [
+              "Set the bench to a moderate incline and position the dumbbells at shoulder height.",
+              "Press the dumbbells upward without letting them drift toward your head.",
+              "Lower them until your elbows are just below the bench, then repeat smoothly."
+            ],
+            "category": "Hypertrophy",
+            "targetSets": 4,
+            "repRange": "6–8 reps",
+            "restSeconds": 120
+          },
+          {
+            "id": "seated-row",
+            "name": "Seated cable row",
+            "description": "A horizontal pulling exercise that develops the mid-back through a stable seated position.",
+            "primaryMuscle": "Back",
+            "secondaryMuscles": [
+              "Biceps",
+              "Rear delts"
+            ],
+            "equipment": "Cable",
+            "difficulty": "Beginner",
+            "instructions": [
+              "Sit tall with a neutral spine and hold the handle with both hands.",
+              "Pull the handle toward your lower ribs while keeping your shoulders down.",
+              "Extend your arms slowly and let your shoulder blades move naturally."
+            ],
+            "category": "Hypertrophy",
+            "targetSets": 4,
+            "repRange": "8–10 reps",
+            "restSeconds": 90
+          },
+          {
+            "id": "bench-press",
+            "name": "Barbell bench press",
+            "description": "A horizontal pressing movement that builds strength across the chest, shoulders, and triceps.",
+            "primaryMuscle": "Chest",
+            "secondaryMuscles": [
+              "Front delts",
+              "Triceps"
+            ],
+            "equipment": "Barbell",
+            "difficulty": "Intermediate",
+            "instructions": [
+              "Set your eyes beneath the bar and plant both feet firmly on the floor.",
+              "Grip the bar just outside shoulder width and lower it with control toward your mid-chest.",
+              "Press the bar upward while keeping your wrists stacked over your elbows."
+            ],
+            "category": "Strength",
+            "targetSets": 3,
+            "repRange": "8–10 reps",
+            "restSeconds": 90
+          },
+          {
+            "id": "lat-pulldown",
+            "name": "Lat pulldown",
+            "description": "A vertical pulling movement that trains the lats while reinforcing controlled shoulder movement.",
+            "primaryMuscle": "Back",
+            "secondaryMuscles": [
+              "Biceps",
+              "Rear delts"
+            ],
+            "equipment": "Cable",
+            "difficulty": "Beginner",
+            "instructions": [
+              "Secure your thighs under the pads and grip the bar slightly wider than shoulder width.",
+              "Pull the bar toward your upper chest by driving your elbows down.",
+              "Return the bar under control without swinging or shrugging."
+            ],
+            "category": "Strength",
+            "targetSets": 3,
+            "repRange": "10–12 reps",
+            "restSeconds": 75
+          }
+        ]
+      },
+      {
+        "id": "lower-b",
+        "name": "Lower body B",
+        "dayType": "workout",
+        "durationMinutes": 52,
+        "exercises": [
+          {
+            "id": "romanian-deadlift",
+            "name": "Romanian deadlift",
+            "description": "A hip-hinge exercise that loads the hamstrings and glutes while reinforcing posterior-chain control.",
+            "primaryMuscle": "Hamstrings",
+            "secondaryMuscles": [
+              "Glutes",
+              "Lower back"
+            ],
+            "equipment": "Barbell",
+            "difficulty": "Intermediate",
+            "instructions": [
+              "Hold the bar close to your thighs with a soft bend in your knees.",
+              "Push your hips back while keeping your spine neutral and the bar close.",
+              "Drive your hips forward to stand without leaning back at the top."
+            ],
+            "category": "Strength",
+            "targetSets": 4,
+            "repRange": "6–8 reps",
+            "restSeconds": 120
+          },
+          {
+            "id": "leg-press",
+            "name": "Leg press",
+            "description": "A supported lower-body press that lets you train the legs with a stable torso position.",
+            "primaryMuscle": "Quads",
+            "secondaryMuscles": [
+              "Glutes",
+              "Hamstrings"
+            ],
+            "equipment": "Machine",
+            "difficulty": "Beginner",
+            "instructions": [
+              "Set the seat so your lower back stays supported at the bottom position.",
+              "Place your feet evenly on the platform and lower it with control.",
+              "Press through the full foot while keeping your knees aligned with your toes."
+            ],
+            "category": "Hypertrophy",
+            "targetSets": 4,
+            "repRange": "8–10 reps",
+            "restSeconds": 90
+          },
+          {
+            "id": "back-squat",
+            "name": "Back squat",
+            "description": "A compound lower-body lift that develops leg strength through a braced, full-body movement.",
+            "primaryMuscle": "Quads",
+            "secondaryMuscles": [
+              "Glutes",
+              "Hamstrings",
+              "Core"
+            ],
+            "equipment": "Barbell",
+            "difficulty": "Advanced",
+            "instructions": [
+              "Rest the bar securely across your upper back and brace before unracking.",
+              "Sit down and back while keeping your knees tracking with your toes.",
+              "Drive through the floor to stand tall without losing your brace."
+            ],
+            "category": "Strength",
+            "targetSets": 3,
+            "repRange": "8–10 reps",
+            "restSeconds": 120
+          },
+          {
+            "id": "calf-raise",
+            "name": "Standing calf raise",
+            "description": "A simple lower-leg exercise for building strength through the calf muscles.",
+            "primaryMuscle": "Calves",
+            "secondaryMuscles": [
+              "Soleus"
+            ],
+            "equipment": "Machine",
+            "difficulty": "Beginner",
+            "instructions": [
+              "Place the balls of your feet on the platform and brace your shoulders under the pads.",
+              "Lower your heels into a comfortable stretch.",
+              "Push through your toes to rise as high as possible, then pause briefly."
+            ],
+            "category": "Hypertrophy",
+            "targetSets": 4,
+            "repRange": "12–15 reps",
+            "restSeconds": 60
+          }
+        ]
+      }
+    ]
+  }
+]

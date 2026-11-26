@@ -1,0 +1,1 @@
+-- No demo or account data is seeded into the foundation database.
